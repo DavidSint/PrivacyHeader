@@ -24,7 +24,6 @@ export default defineConfig({
     browser_specific_settings: {
       gecko: {
         id: "privacy-header@davidsint.com",
-        // @ts-expect-error: data_collection_permissions is a new requirement not yet in WXT types
         data_collection_permissions: {
           required: ["none"]
         }
